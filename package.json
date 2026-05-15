@@ -1,0 +1,13 @@
+{
+  "name": "-modelo",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node parte5/app.js", 
+    "next": "bash nova-parte.SH"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
